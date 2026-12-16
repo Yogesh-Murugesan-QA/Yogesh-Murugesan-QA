@@ -18,7 +18,7 @@
 
 ### 🚀 About Me
 
-SDET-2 with **3.5+ years** building Java-based test automation for mobile, web, and API layers in **fintech and banking**. At **Niyo**, I own quality for debit card onboarding and post-onboarding flows (KYC, card ordering, card configuration, transactions, reversals, settlements) for **DCB Bank** and **SBM Bank India**, including the pod-level QA go/no-go release sign-off.
+SDET-2 with **4+ years** building Java-based test automation for mobile, web, and API layers in **fintech and banking**. At **Niyo**, I own quality for debit card onboarding and post-onboarding flows (KYC, card ordering, card configuration, transactions, reversals, settlements) for **DCB Bank** and **SBM Bank India**, including the pod-level QA go/no-go release sign-off.
 
 - 📱 **Cross-platform mobile automation** with Appium Flutter Driver on Android and iOS
 - 🔗 **API and event-driven testing** with REST Assured, Postman, and Apache Kafka producer/consumer validation
